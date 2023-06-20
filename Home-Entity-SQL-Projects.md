@@ -3,6 +3,9 @@ Welcome to the HigherEdERP wiki!
 <html><body>
 
 
+<html><body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Category | Item
 -- | --
 Applications | Active Directory
@@ -43,6 +46,7 @@ Integration | iZenda
 Integration | Jenzabar EX/ICS J1
 Integration | Microsoft BI-Stack (SSIS, SSRS)
 Integration | MS Office
+Integration | PowerCampus-GoldMine
 Integration | Powershell
 Integration | ServiceNow
 Integration | Sql Server
@@ -59,6 +63,10 @@ Reports | National Student Clearinghouse Data Request Queries
 Reports | Office of Civil Rights (OCR)
 Reports | PowerFaids
 Reports | State Audits
+
+<!--EndFragment-->
+</body>
+</html>
 
 <!--EndFragment-->
 </body>
